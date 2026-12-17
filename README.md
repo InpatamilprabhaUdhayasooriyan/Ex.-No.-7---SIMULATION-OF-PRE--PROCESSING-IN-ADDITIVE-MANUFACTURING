@@ -47,7 +47,7 @@
 <img width="1852" height="941" alt="Screenshot 2026-12-17 232043" src="https://github.com/user-attachments/assets/b76731b8-15c3-4c36-9562-2d707b98fc54" />
 
 
-### Name:INPATAMILPRABHA
+### Name:INPATAMILPRABHA U
 ### Register Number:212226040192
 
 ## Result: 
